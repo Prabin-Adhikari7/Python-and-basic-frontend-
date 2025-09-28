@@ -1,0 +1,15 @@
+table{
+    margin: 10px;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,td{
+    border: 1px solid black;
+    text-align: center;
+    padding: 8px;
+}
+
+p{
+    background-color: grey;
+}
